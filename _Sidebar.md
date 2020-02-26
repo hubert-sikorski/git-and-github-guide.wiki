@@ -1,3 +1,4 @@
+- Home
 - Git commands
 - Git workflow
 - Ignoring files
