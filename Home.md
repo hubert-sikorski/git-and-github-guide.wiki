@@ -1,5 +1,7 @@
 # Welcome to the git-and-github-guide wiki!
 
+(Work in progress)
+
 This repository aims to collect all the knowledge surrounding Git and GitHub/GitLab software, using them in an organized way and keeping up with best practices.
 
 ## Table of content:
