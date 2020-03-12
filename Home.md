@@ -11,4 +11,5 @@ This repository aims to collect all the knowledge surrounding Git and GitHub/Git
 - [Ignoring files](#ignoring-files)
 - [Committing guideline](#committing-guideline)
 - [Using GitHub](#using-github)
-- [Working in a Team](#working-in-a-team)
+- [Markdown for README files](#markdown-for-readme-files)
+- [Other sources](#other-sources)
